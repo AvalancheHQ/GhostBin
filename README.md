@@ -4,6 +4,7 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/github/languages/top/0x30c4/GhostBin?style=flat-square" alt="Test">
+  <a href="https://codspeed.io/AvalancheHQ/GhostBin?utm_source=badge"><img src="https://img.shields.io/endpoint?url=https://codspeed.io/badge.json&style=flat-square" alt="CodSpeed" /></a>
 </p>
 <p align="justify">
   GhostBin is a lightweight, high-performance pastebin built with Go and Redis. Designed with simplicity and speed in mind, GhostBin offers a fast and efficient platform for sharing text snippets effortlessly.
@@ -237,7 +238,7 @@ GhostBin can be easily deployed using Docker Compose. Follow these steps to depl
     Deploy the production environment:
 
     ```bash
-    # Start production environment
+# Start production environment
     make up-prod
     
     # Stop production environment
